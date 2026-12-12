@@ -1,17 +1,28 @@
 # Andrles
 
-Создаю приложения и инструменты для повседневных и рабочих задач. Здесь собраны мои проекты: утилиты для macOS, прикладные инструменты и аналитические исследования.
+Создаю приложения для macOS и инструменты для повседневных и рабочих задач.
 
-## Избранные проекты
+## Проекты, над которыми работаю
 
-| Проект | Для чего |
-| --- | --- |
-| [KeySwitch](https://github.com/Andrles/KeySwitch) | Офлайн-утилита для macOS: исправляет слова, набранные в неверной русской или английской раскладке |
-| [BMW Import](https://github.com/Andrles/BMW-Import) | Локальный калькулятор стоимости ввоза автомобиля и подготовки предложения клиенту |
+### [FLUX Studio](https://github.com/Andrles/FluxStudio)
+
+Локальная генерация и редактирование изображений на Mac с Apple Silicon. После загрузки модели вычисления работают офлайн.
+
+[О проекте](https://github.com/Andrles/FluxStudio) · [Скачать](https://github.com/Andrles/FluxStudio/releases/latest)
+
+### [KeySwitch](https://github.com/Andrles/KeySwitch)
+
+Исправление слов, набранных в неверной русской или английской раскладке. Обработка текста выполняется локально на Mac.
+
+[О проекте](https://github.com/Andrles/KeySwitch) · [Скачать](https://github.com/Andrles/KeySwitch/releases/latest)
+
+### [BMW Import](https://github.com/Andrles/BMW-Import)
+
+Расчёт стоимости ввоза автомобиля из Китая в Россию и подготовка предложения клиенту.
+
+[О проекте](https://github.com/Andrles/BMW-Import) · [Скачать](https://github.com/Andrles/BMW-Import/releases/latest)
 
 ## Разделы
 
-[**Приложения**](https://github.com/Andrles/Andrles/tree/main/apps) — возможности, платформы и ссылки на скачивание.
-
-[**Аналитика**](https://github.com/Andrles/Andrles/tree/main/analytics) — исследования, SQL, Python и A/B-тесты.
-
+- **[Приложения](https://github.com/Andrles/Andrles/tree/main/apps)** — возможности, системные требования и ссылки на скачивание.
+- **[Аналитика данных](https://github.com/Andrles/Andrles/tree/main/analytics)** — исследования, SQL, Python и A/B-тесты.
